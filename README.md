@@ -53,7 +53,7 @@ terraform fmt -recursive -write .
 directory: ui
 
 ```shell
-npx prettier -w .
+npm run format
 ```
 
 ### init
@@ -63,6 +63,14 @@ environment: AWS_PROFILE=beerienteering
 
 ```shell
 terraform init -backend-config=tfvars/pro.backend.tfvars
+```
+
+### lint
+
+directory: ui
+
+```shell
+npm run lint
 ```
 
 ### plan
